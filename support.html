@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support</title>
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --text: #11151f; --muted: #5a6275; --accent: #0a7a5e; --card: #f3f5f8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1020; --text: #eef1f7; --muted: #a3abbd; --accent: #79e2c0; --card: #141a2b; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header img { width: 56px; height: 56px; border-radius: 13px; }
+  nav a { margin-right: 16px; }
+  a { color: var(--accent); }
+  h1 { font-size: 30px; margin: 0; }
+  h2 { font-size: 20px; margin: 28px 0 6px; }
+  p, li { color: var(--text); }
+  .muted { color: var(--muted); font-size: 15px; }
+  section { background: var(--card); border-radius: 14px; padding: 4px 18px 10px; margin: 14px 0; }
+</style>
+</head>
+<body><main>
+<header><img src="icon.png" alt=""><h1>Support</h1></header>
+<nav class="muted"><a href="index.html">NetStack</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+
+<p>Need a hand with NetStack? Write to <a href="mailto:help-netstack@ansu.ca">help-netstack@ansu.ca</a> with what happened and your app version (Settings → About). Send feedback in the app fills the version in for you.</p>
+<section><h2>Getting started</h2><p>Add a server, then add each service with its home address, its away address if you reach it from outside, and its API key (Settings → General in Sonarr, Radarr, Prowlarr and Bazarr). To look around first, tap Try demo on the first screen.</p></section>
+<section><h2>A service won't connect</h2><p>Check the address and port from a browser on the same network, and that the API key is current. Settings → Advanced → Connection log shows why recent requests failed, with keys removed. Addresses with self-signed certificates aren't supported yet.</p></section>
+<section><h2>Notifications</h2><p>Notifications go through a small relay that you or your server's owner runs, so Sonarr, Radarr and Seerr can reach phones. Set its address in Settings → Notifications, then turn notifications on for a server. If someone else runs your server, ask them for the relay address.</p></section>
+<section><h2>Sharing with family</h2><p>Settings → Servers → a server → Export as QR code. Choose a PIN, then scan the code on the other phone with Import from QR code. Share the PIN another way, and only with people you trust.</p></section>
+<section><h2>Removing your data</h2><p>Delete a server in Settings, or delete the app. See the <a href="privacy.html">privacy policy</a>.</p></section>
+
+</main></body>
+</html>

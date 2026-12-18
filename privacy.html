@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy</title>
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --text: #11151f; --muted: #5a6275; --accent: #0a7a5e; --card: #f3f5f8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1020; --text: #eef1f7; --muted: #a3abbd; --accent: #79e2c0; --card: #141a2b; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header img { width: 56px; height: 56px; border-radius: 13px; }
+  nav a { margin-right: 16px; }
+  a { color: var(--accent); }
+  h1 { font-size: 30px; margin: 0; }
+  h2 { font-size: 20px; margin: 28px 0 6px; }
+  p, li { color: var(--text); }
+  .muted { color: var(--muted); font-size: 15px; }
+  section { background: var(--card); border-radius: 14px; padding: 4px 18px 10px; margin: 14px 0; }
+</style>
+</head>
+<body><main>
+<header><img src="icon.png" alt=""><h1>Privacy policy</h1></header>
+<nav class="muted"><a href="index.html">NetStack</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+
+<p>NetStack is a free app for managing media servers you run yourself, such as Sonarr, Radarr, qBittorrent, Seerr and Jellyfin. This policy explains what the app keeps, where it sends data, and how to remove it.</p>
+<p class="muted">Last updated December 17, 2026</p>
+<section><h2>What NetStack keeps</h2><p>The servers and services you add, and your settings, are saved on this phone. API keys, passwords and custom header values go in the phone’s secure storage (Keychain on iPhone, Keystore on Android). The app also keeps a short log of failed requests on the phone, with keys, passwords and tokens removed, so you can see why a service didn’t answer.</p></section>
+<section><h2>Who NetStack talks to</h2><p>Only the addresses you enter for your services. Posters and artwork load from the addresses those services give, which can include public image sites such as TheMovieDB.</p></section>
+<section><h2>Notifications</h2><p>Notifications are off until you turn them on for a server. When you do, the app sends this phone’s push token, its name and the events you chose to the relay address you enter, which is run by you or by whoever runs your server. The relay passes events from your services to Expo’s push service, which delivers them through Apple or Google. A notification can include the title of a show or movie. Turning notifications off removes this phone from the relay.</p></section>
+<section><h2>Home-screen widgets</h2><p>If you add a NetStack widget, the app saves a short summary for it on this phone, such as upcoming titles and download progress. It stays on the phone.</p></section>
+<section><h2>Camera and Face ID</h2><p>The camera is used only to scan a server’s QR code, and no pictures are saved. App lock uses Face ID, Touch ID, your fingerprint or the phone’s passcode through the phone itself; NetStack only learns whether it worked.</p></section>
+<section><h2>What NetStack doesn’t do</h2><p>There are no accounts, ads, analytics or tracking, and nothing is sent to the people who make NetStack. If you send feedback, you choose what to send and where.</p></section>
+<section><h2>Sharing a server</h2><p>Export as QR code puts a server’s addresses and keys into a code locked with a PIN you choose. Anyone with the code and the PIN can use those services, so share it only with people you trust.</p></section>
+<section><h2>Children</h2><p>NetStack is a tool for people who run their own media servers and isn’t directed at children.</p></section>
+<section><h2>Removing your data</h2><p>Delete a server in Settings to remove it and its keys from this phone. Deleting the app removes everything it saved on the phone.</p></section>
+<section><h2>Changes</h2><p>If this policy changes, the new version will be in the app and on this page, with a new date.</p></section>
+<section><h2>Contact</h2><p>Questions about this policy: <a href="mailto:help-netstack@ansu.ca">help-netstack@ansu.ca</a></p></section>
+
+</main></body>
+</html>
